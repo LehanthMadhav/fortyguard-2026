@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+api_explor/.env
+api_explor/.venv/
+api_explor/__pycache__/
