@@ -1,5 +1,4 @@
 import os
-
 import requests
 from dotenv import load_dotenv
 
@@ -13,7 +12,8 @@ if not API_KEY:
 url = "https://api.fortyguard.com/v1/heatmap"
 
 headers = {
-    "api-key": API_KEY
+    "api-key": API_KEY,
+    "Content-Type": "application/json",
 }
 
 payload = {
@@ -26,26 +26,36 @@ payload = {
                 "geometry": {
                     "type": "Polygon",
                     "coordinates": [[
-                        [-87.65, 41.85],
-                        [-87.60, 41.85],
-                        [-87.60, 41.90],
-                        [-87.65, 41.90],
-                        [-87.65, 41.85]
+                        [-74.0170, 40.7050],
+                        [-74.0030, 40.7050],
+                        [-74.0030, 40.7180],
+                        [-74.0170, 40.7180],
+                        [-74.0170, 40.7050]
                     ]]
                 }
             }
         ]
     },
     "date_time": {
-        "start_date": "2024-07-15",
+        "start_date": "2026-07-15",
         "start_time": "14:00",
         "filter_type": 1
     },
     "granularity": 100
 }
 
-response = requests.post(url, headers=headers, json=payload, timeout=30)
+try:
+    response = requests.post(
+        url,
+        headers=headers,
+        json=payload,
+        timeout=60
+    )
 
-print("Status code:", response.status_code)
-print("Response:")
-print(response.text)
+    print("HTTP Status:", response.status_code)
+    print("Response:")
+    print(response.text)
+
+except requests.RequestException as e:
+    print("Request failed:")
+    print(e)
