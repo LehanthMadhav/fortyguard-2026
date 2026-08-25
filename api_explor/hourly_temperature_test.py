@@ -6,6 +6,10 @@ from dotenv import load_dotenv
 load_dotenv()
 
 API_KEY = os.getenv("FORTYGUARD_API_KEY")
+ACTIVITIES_FILE = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)),
+    "hourly_temperature_activities.json"
+)
 
 if not API_KEY:
     raise ValueError("FORTYGUARD_API_KEY is missing from .env")
@@ -76,15 +80,24 @@ def submit_hour(hour):
 
     activity_id = data["data"]["activity_id"]
 
+
     print("Activity ID:", activity_id)
 
     return activity_id
 
 
-# Pilot: only two hours
-hours = [10, 11]
+# Submit only the remaining hours; existing activity IDs are preserved below.
+hours = [12, 13, 14, 15, 16, 17]
 
-results = {}
+try:
+    with open(
+        ACTIVITIES_FILE,
+        "r",
+        encoding="utf-8"
+    ) as file:
+        results = json.load(file)
+except FileNotFoundError:
+    results = {}
 
 for hour in hours:
 
@@ -95,7 +108,7 @@ for hour in hours:
 
 
 with open(
-    "hourly_temperature_activities.json",
+    ACTIVITIES_FILE,
     "w",
     encoding="utf-8"
 ) as file:
@@ -109,4 +122,4 @@ print("==============================")
 for hour, activity_id in results.items():
     print(f"{hour}:00 → {activity_id}")
 
-print("\nSaved to hourly_temperature_activities.json")
+print(f"\nSaved to {ACTIVITIES_FILE}")
