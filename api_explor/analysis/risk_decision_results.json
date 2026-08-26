@@ -1,0 +1,4383 @@
+{
+  "analysis_type": "risk_decision_engine",
+  "input_file": "risk_anomaly_results.json",
+  "dataset_summary": {
+    "tiles_processed": 150,
+    "tiles_skipped": 0
+  },
+  "decision_distribution": {
+    "IMMEDIATE_ALERT": 8,
+    "HIGH_PRIORITY_MONITORING": 11,
+    "ENHANCED_MONITORING": 0,
+    "NORMAL_MONITORING": 131
+  },
+  "top_risk_tiles": [
+    {
+      "tile_id": 149,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.9142,
+      "temperature_change": 4.1059,
+      "temperatures": [
+        29.2303,
+        29.8929,
+        31.1792,
+        32.5473,
+        33.1424,
+        33.9142,
+        33.0247,
+        33.3362
+      ],
+      "minimum_temperature": 29.2303,
+      "maximum_temperature": 33.9142,
+      "mean_temperature": 32.0334,
+      "maximum_rise": 1.3681,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 137,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.9107,
+      "temperature_change": 4.1056,
+      "temperatures": [
+        29.2283,
+        29.8899,
+        31.1757,
+        32.5446,
+        33.1396,
+        33.9107,
+        33.0229,
+        33.3339
+      ],
+      "minimum_temperature": 29.2283,
+      "maximum_temperature": 33.9107,
+      "mean_temperature": 32.0307,
+      "maximum_rise": 1.3689,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 125,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.9073,
+      "temperature_change": 4.1052,
+      "temperatures": [
+        29.2263,
+        29.8869,
+        31.1723,
+        32.5418,
+        33.1368,
+        33.9073,
+        33.0212,
+        33.3315
+      ],
+      "minimum_temperature": 29.2263,
+      "maximum_temperature": 33.9073,
+      "mean_temperature": 32.028,
+      "maximum_rise": 1.3695,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 113,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.9038,
+      "temperature_change": 4.1049,
+      "temperatures": [
+        29.2243,
+        29.884,
+        31.1688,
+        32.539,
+        33.134,
+        33.9038,
+        33.0194,
+        33.3292
+      ],
+      "minimum_temperature": 29.2243,
+      "maximum_temperature": 33.9038,
+      "mean_temperature": 32.0253,
+      "maximum_rise": 1.3702,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 101,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.9004,
+      "temperature_change": 4.1045,
+      "temperatures": [
+        29.2223,
+        29.881,
+        31.1653,
+        32.5363,
+        33.1313,
+        33.9004,
+        33.0176,
+        33.3268
+      ],
+      "minimum_temperature": 29.2223,
+      "maximum_temperature": 33.9004,
+      "mean_temperature": 32.0226,
+      "maximum_rise": 1.371,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 89,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.8969,
+      "temperature_change": 4.1042,
+      "temperatures": [
+        29.2203,
+        29.878,
+        31.1619,
+        32.5335,
+        33.1285,
+        33.8969,
+        33.0159,
+        33.3245
+      ],
+      "minimum_temperature": 29.2203,
+      "maximum_temperature": 33.8969,
+      "mean_temperature": 32.0199,
+      "maximum_rise": 1.3716,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 77,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.8935,
+      "temperature_change": 4.1039,
+      "temperatures": [
+        29.2183,
+        29.8751,
+        31.1584,
+        32.5308,
+        33.1257,
+        33.8935,
+        33.0141,
+        33.3222
+      ],
+      "minimum_temperature": 29.2183,
+      "maximum_temperature": 33.8935,
+      "mean_temperature": 32.0173,
+      "maximum_rise": 1.3724,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 65,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.89,
+      "temperature_change": 4.1035,
+      "temperatures": [
+        29.2163,
+        29.8721,
+        31.155,
+        32.528,
+        33.1229,
+        33.89,
+        33.0124,
+        33.3198
+      ],
+      "minimum_temperature": 29.2163,
+      "maximum_temperature": 33.89,
+      "mean_temperature": 32.0146,
+      "maximum_rise": 1.373,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 46,
+      "risk_level": "HIGH",
+      "risk_score": 3,
+      "peak_temperature": 32.3572,
+      "temperature_change": 3.9484,
+      "temperatures": [
+        28.3289,
+        28.5503,
+        29.6159,
+        31.2993,
+        31.888,
+        32.3572,
+        32.2304,
+        32.2773
+      ],
+      "minimum_temperature": 28.3289,
+      "maximum_temperature": 32.3572,
+      "mean_temperature": 30.8184,
+      "maximum_rise": 1.6834,
+      "reasons": [
+        "Rapid hourly temperature increase",
+        "High temperature variability"
+      ],
+      "decision": "HIGH_PRIORITY_MONITORING",
+      "priority": "HIGH",
+      "recommended_action": "Increase monitoring frequency and inspect the area."
+    },
+    {
+      "tile_id": 56,
+      "risk_level": "HIGH",
+      "risk_score": 3,
+      "peak_temperature": 32.3571,
+      "temperature_change": 3.9484,
+      "temperatures": [
+        28.3288,
+        28.5502,
+        29.6158,
+        31.2992,
+        31.8879,
+        32.3571,
+        32.2304,
+        32.2772
+      ],
+      "minimum_temperature": 28.3288,
+      "maximum_temperature": 32.3571,
+      "mean_temperature": 30.8183,
+      "maximum_rise": 1.6834,
+      "reasons": [
+        "Rapid hourly temperature increase",
+        "High temperature variability"
+      ],
+      "decision": "HIGH_PRIORITY_MONITORING",
+      "priority": "HIGH",
+      "recommended_action": "Increase monitoring frequency and inspect the area."
+    }
+  ],
+  "all_decisions": [
+    {
+      "tile_id": 149,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.9142,
+      "temperature_change": 4.1059,
+      "temperatures": [
+        29.2303,
+        29.8929,
+        31.1792,
+        32.5473,
+        33.1424,
+        33.9142,
+        33.0247,
+        33.3362
+      ],
+      "minimum_temperature": 29.2303,
+      "maximum_temperature": 33.9142,
+      "mean_temperature": 32.0334,
+      "maximum_rise": 1.3681,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 137,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.9107,
+      "temperature_change": 4.1056,
+      "temperatures": [
+        29.2283,
+        29.8899,
+        31.1757,
+        32.5446,
+        33.1396,
+        33.9107,
+        33.0229,
+        33.3339
+      ],
+      "minimum_temperature": 29.2283,
+      "maximum_temperature": 33.9107,
+      "mean_temperature": 32.0307,
+      "maximum_rise": 1.3689,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 125,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.9073,
+      "temperature_change": 4.1052,
+      "temperatures": [
+        29.2263,
+        29.8869,
+        31.1723,
+        32.5418,
+        33.1368,
+        33.9073,
+        33.0212,
+        33.3315
+      ],
+      "minimum_temperature": 29.2263,
+      "maximum_temperature": 33.9073,
+      "mean_temperature": 32.028,
+      "maximum_rise": 1.3695,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 113,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.9038,
+      "temperature_change": 4.1049,
+      "temperatures": [
+        29.2243,
+        29.884,
+        31.1688,
+        32.539,
+        33.134,
+        33.9038,
+        33.0194,
+        33.3292
+      ],
+      "minimum_temperature": 29.2243,
+      "maximum_temperature": 33.9038,
+      "mean_temperature": 32.0253,
+      "maximum_rise": 1.3702,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 101,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.9004,
+      "temperature_change": 4.1045,
+      "temperatures": [
+        29.2223,
+        29.881,
+        31.1653,
+        32.5363,
+        33.1313,
+        33.9004,
+        33.0176,
+        33.3268
+      ],
+      "minimum_temperature": 29.2223,
+      "maximum_temperature": 33.9004,
+      "mean_temperature": 32.0226,
+      "maximum_rise": 1.371,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 89,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.8969,
+      "temperature_change": 4.1042,
+      "temperatures": [
+        29.2203,
+        29.878,
+        31.1619,
+        32.5335,
+        33.1285,
+        33.8969,
+        33.0159,
+        33.3245
+      ],
+      "minimum_temperature": 29.2203,
+      "maximum_temperature": 33.8969,
+      "mean_temperature": 32.0199,
+      "maximum_rise": 1.3716,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 77,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.8935,
+      "temperature_change": 4.1039,
+      "temperatures": [
+        29.2183,
+        29.8751,
+        31.1584,
+        32.5308,
+        33.1257,
+        33.8935,
+        33.0141,
+        33.3222
+      ],
+      "minimum_temperature": 29.2183,
+      "maximum_temperature": 33.8935,
+      "mean_temperature": 32.0173,
+      "maximum_rise": 1.3724,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 65,
+      "risk_level": "CRITICAL",
+      "risk_score": 5,
+      "peak_temperature": 33.89,
+      "temperature_change": 4.1035,
+      "temperatures": [
+        29.2163,
+        29.8721,
+        31.155,
+        32.528,
+        33.1229,
+        33.89,
+        33.0124,
+        33.3198
+      ],
+      "minimum_temperature": 29.2163,
+      "maximum_temperature": 33.89,
+      "mean_temperature": 32.0146,
+      "maximum_rise": 1.373,
+      "reasons": [
+        "Unusually high maximum temperature",
+        "Large temperature change during observation period",
+        "High temperature variability"
+      ],
+      "decision": "IMMEDIATE_ALERT",
+      "priority": "CRITICAL",
+      "recommended_action": "Immediate inspection and intervention required."
+    },
+    {
+      "tile_id": 46,
+      "risk_level": "HIGH",
+      "risk_score": 3,
+      "peak_temperature": 32.3572,
+      "temperature_change": 3.9484,
+      "temperatures": [
+        28.3289,
+        28.5503,
+        29.6159,
+        31.2993,
+        31.888,
+        32.3572,
+        32.2304,
+        32.2773
+      ],
+      "minimum_temperature": 28.3289,
+      "maximum_temperature": 32.3572,
+      "mean_temperature": 30.8184,
+      "maximum_rise": 1.6834,
+      "reasons": [
+        "Rapid hourly temperature increase",
+        "High temperature variability"
+      ],
+      "decision": "HIGH_PRIORITY_MONITORING",
+      "priority": "HIGH",
+      "recommended_action": "Increase monitoring frequency and inspect the area."
+    },
+    {
+      "tile_id": 56,
+      "risk_level": "HIGH",
+      "risk_score": 3,
+      "peak_temperature": 32.3571,
+      "temperature_change": 3.9484,
+      "temperatures": [
+        28.3288,
+        28.5502,
+        29.6158,
+        31.2992,
+        31.8879,
+        32.3571,
+        32.2304,
+        32.2772
+      ],
+      "minimum_temperature": 28.3288,
+      "maximum_temperature": 32.3571,
+      "mean_temperature": 30.8183,
+      "maximum_rise": 1.6834,
+      "reasons": [
+        "Rapid hourly temperature increase",
+        "High temperature variability"
+      ],
+      "decision": "HIGH_PRIORITY_MONITORING",
+      "priority": "HIGH",
+      "recommended_action": "Increase monitoring frequency and inspect the area."
+    },
+    {
+      "tile_id": 24,
+      "risk_level": "HIGH",
+      "risk_score": 3,
+      "peak_temperature": 32.3568,
+      "temperature_change": 3.9483,
+      "temperatures": [
+        28.3287,
+        28.55,
+        29.6156,
+        31.299,
+        31.8877,
+        32.3568,
+        32.2303,
+        32.277
+      ],
+      "minimum_temperature": 28.3287,
+      "maximum_temperature": 32.3568,
+      "mean_temperature": 30.8181,
+      "maximum_rise": 1.6834,
+      "reasons": [
+        "Rapid hourly temperature increase",
+        "High temperature variability"
+      ],
+      "decision": "HIGH_PRIORITY_MONITORING",
+      "priority": "HIGH",
+      "recommended_action": "Increase monitoring frequency and inspect the area."
+    },
+    {
+      "tile_id": 80,
+      "risk_level": "HIGH",
+      "risk_score": 3,
+      "peak_temperature": 32.3568,
+      "temperature_change": 3.9483,
+      "temperatures": [
+        28.3287,
+        28.5499,
+        29.6155,
+        31.2989,
+        31.8876,
+        32.3568,
+        32.2302,
+        32.277
+      ],
+      "minimum_temperature": 28.3287,
+      "maximum_temperature": 32.3568,
+      "mean_temperature": 30.8181,
+      "maximum_rise": 1.6834,
+      "reasons": [
+        "Rapid hourly temperature increase",
+        "High temperature variability"
+      ],
+      "decision": "HIGH_PRIORITY_MONITORING",
+      "priority": "HIGH",
+      "recommended_action": "Increase monitoring frequency and inspect the area."
+    },
+    {
+      "tile_id": 13,
+      "risk_level": "HIGH",
+      "risk_score": 3,
+      "peak_temperature": 32.3567,
+      "temperature_change": 3.9483,
+      "temperatures": [
+        28.3286,
+        28.5498,
+        29.6154,
+        31.2988,
+        31.8876,
+        32.3567,
+        32.2302,
+        32.2769
+      ],
+      "minimum_temperature": 28.3286,
+      "maximum_temperature": 32.3567,
+      "mean_temperature": 30.818,
+      "maximum_rise": 1.6834,
+      "reasons": [
+        "Rapid hourly temperature increase",
+        "High temperature variability"
+      ],
+      "decision": "HIGH_PRIORITY_MONITORING",
+      "priority": "HIGH",
+      "recommended_action": "Increase monitoring frequency and inspect the area."
+    },
+    {
+      "tile_id": 92,
+      "risk_level": "HIGH",
+      "risk_score": 3,
+      "peak_temperature": 32.3566,
+      "temperature_change": 3.9482,
+      "temperatures": [
+        28.3286,
+        28.5497,
+        29.6153,
+        31.2988,
+        31.8875,
+        32.3566,
+        32.2301,
+        32.2768
+      ],
+      "minimum_temperature": 28.3286,
+      "maximum_temperature": 32.3566,
+      "mean_temperature": 30.8179,
+      "maximum_rise": 1.6835,
+      "reasons": [
+        "Rapid hourly temperature increase",
+        "High temperature variability"
+      ],
+      "decision": "HIGH_PRIORITY_MONITORING",
+      "priority": "HIGH",
+      "recommended_action": "Increase monitoring frequency and inspect the area."
+    },
+    {
+      "tile_id": 2,
+      "risk_level": "HIGH",
+      "risk_score": 3,
+      "peak_temperature": 32.3565,
+      "temperature_change": 3.9483,
+      "temperatures": [
+        28.3285,
+        28.5497,
+        29.6152,
+        31.2987,
+        31.8874,
+        32.3565,
+        32.2301,
+        32.2768
+      ],
+      "minimum_temperature": 28.3285,
+      "maximum_temperature": 32.3565,
+      "mean_temperature": 30.8179,
+      "maximum_rise": 1.6835,
+      "reasons": [
+        "Rapid hourly temperature increase",
+        "High temperature variability"
+      ],
+      "decision": "HIGH_PRIORITY_MONITORING",
+      "priority": "HIGH",
+      "recommended_action": "Increase monitoring frequency and inspect the area."
+    },
+    {
+      "tile_id": 104,
+      "risk_level": "HIGH",
+      "risk_score": 3,
+      "peak_temperature": 32.3564,
+      "temperature_change": 3.9482,
+      "temperatures": [
+        28.3285,
+        28.5496,
+        29.6152,
+        31.2986,
+        31.8874,
+        32.3564,
+        32.23,
+        32.2767
+      ],
+      "minimum_temperature": 28.3285,
+      "maximum_temperature": 32.3564,
+      "mean_temperature": 30.8178,
+      "maximum_rise": 1.6834,
+      "reasons": [
+        "Rapid hourly temperature increase",
+        "High temperature variability"
+      ],
+      "decision": "HIGH_PRIORITY_MONITORING",
+      "priority": "HIGH",
+      "recommended_action": "Increase monitoring frequency and inspect the area."
+    },
+    {
+      "tile_id": 116,
+      "risk_level": "HIGH",
+      "risk_score": 3,
+      "peak_temperature": 32.3563,
+      "temperature_change": 3.9482,
+      "temperatures": [
+        28.3284,
+        28.5495,
+        29.615,
+        31.2985,
+        31.8872,
+        32.3563,
+        32.23,
+        32.2766
+      ],
+      "minimum_temperature": 28.3284,
+      "maximum_temperature": 32.3563,
+      "mean_temperature": 30.8177,
+      "maximum_rise": 1.6835,
+      "reasons": [
+        "Rapid hourly temperature increase",
+        "High temperature variability"
+      ],
+      "decision": "HIGH_PRIORITY_MONITORING",
+      "priority": "HIGH",
+      "recommended_action": "Increase monitoring frequency and inspect the area."
+    },
+    {
+      "tile_id": 128,
+      "risk_level": "HIGH",
+      "risk_score": 3,
+      "peak_temperature": 32.3561,
+      "temperature_change": 3.9482,
+      "temperatures": [
+        28.3283,
+        28.5493,
+        29.6149,
+        31.2984,
+        31.8871,
+        32.3561,
+        32.2299,
+        32.2765
+      ],
+      "minimum_temperature": 28.3283,
+      "maximum_temperature": 32.3561,
+      "mean_temperature": 30.8176,
+      "maximum_rise": 1.6835,
+      "reasons": [
+        "Rapid hourly temperature increase",
+        "High temperature variability"
+      ],
+      "decision": "HIGH_PRIORITY_MONITORING",
+      "priority": "HIGH",
+      "recommended_action": "Increase monitoring frequency and inspect the area."
+    },
+    {
+      "tile_id": 140,
+      "risk_level": "HIGH",
+      "risk_score": 3,
+      "peak_temperature": 32.356,
+      "temperature_change": 3.9482,
+      "temperatures": [
+        28.3282,
+        28.5492,
+        29.6147,
+        31.2983,
+        31.887,
+        32.356,
+        32.2298,
+        32.2764
+      ],
+      "minimum_temperature": 28.3282,
+      "maximum_temperature": 32.356,
+      "mean_temperature": 30.8175,
+      "maximum_rise": 1.6836,
+      "reasons": [
+        "Rapid hourly temperature increase",
+        "High temperature variability"
+      ],
+      "decision": "HIGH_PRIORITY_MONITORING",
+      "priority": "HIGH",
+      "recommended_action": "Increase monitoring frequency and inspect the area."
+    },
+    {
+      "tile_id": 54,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.8866,
+      "temperature_change": 4.1032,
+      "temperatures": [
+        29.2143,
+        29.8691,
+        31.1515,
+        32.5252,
+        33.1202,
+        33.8866,
+        33.0106,
+        33.3175
+      ],
+      "minimum_temperature": 29.2143,
+      "maximum_temperature": 33.8866,
+      "mean_temperature": 32.0119,
+      "maximum_rise": 1.3737,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 43,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.8831,
+      "temperature_change": 4.1028,
+      "temperatures": [
+        29.2123,
+        29.8661,
+        31.148,
+        32.5225,
+        33.1174,
+        33.8831,
+        33.0088,
+        33.3151
+      ],
+      "minimum_temperature": 29.2123,
+      "maximum_temperature": 33.8831,
+      "mean_temperature": 32.0092,
+      "maximum_rise": 1.3745,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 32,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.8797,
+      "temperature_change": 4.1025,
+      "temperatures": [
+        29.2103,
+        29.8632,
+        31.1446,
+        32.5197,
+        33.1146,
+        33.8797,
+        33.0071,
+        33.3128
+      ],
+      "minimum_temperature": 29.2103,
+      "maximum_temperature": 33.8797,
+      "mean_temperature": 32.0065,
+      "maximum_rise": 1.3751,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 21,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.8762,
+      "temperature_change": 4.1021,
+      "temperatures": [
+        29.2083,
+        29.8602,
+        31.1411,
+        32.5169,
+        33.1118,
+        33.8762,
+        33.0053,
+        33.3104
+      ],
+      "minimum_temperature": 29.2083,
+      "maximum_temperature": 33.8762,
+      "mean_temperature": 32.0038,
+      "maximum_rise": 1.3758,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 10,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.8728,
+      "temperature_change": 4.1018,
+      "temperatures": [
+        29.2063,
+        29.8572,
+        31.1376,
+        32.5142,
+        33.109,
+        33.8728,
+        33.0036,
+        33.3081
+      ],
+      "minimum_temperature": 29.2063,
+      "maximum_temperature": 33.8728,
+      "mean_temperature": 32.0011,
+      "maximum_rise": 1.3766,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 148,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.605,
+      "temperature_change": 4.0747,
+      "temperatures": [
+        29.0513,
+        29.6263,
+        30.8688,
+        32.2995,
+        32.8933,
+        33.605,
+        32.867,
+        33.126
+      ],
+      "minimum_temperature": 29.0513,
+      "maximum_temperature": 33.605,
+      "mean_temperature": 31.7921,
+      "maximum_rise": 1.4307,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 136,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.6017,
+      "temperature_change": 4.0743,
+      "temperatures": [
+        29.0494,
+        29.6234,
+        30.8654,
+        32.2968,
+        32.8906,
+        33.6017,
+        32.8653,
+        33.1237
+      ],
+      "minimum_temperature": 29.0494,
+      "maximum_temperature": 33.6017,
+      "mean_temperature": 31.7895,
+      "maximum_rise": 1.4314,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 124,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.5983,
+      "temperature_change": 4.074,
+      "temperatures": [
+        29.0474,
+        29.6205,
+        30.862,
+        32.2941,
+        32.8879,
+        33.5983,
+        32.8635,
+        33.1214
+      ],
+      "minimum_temperature": 29.0474,
+      "maximum_temperature": 33.5983,
+      "mean_temperature": 31.7869,
+      "maximum_rise": 1.4321,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 112,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.5949,
+      "temperature_change": 4.0736,
+      "temperatures": [
+        29.0455,
+        29.6176,
+        30.8586,
+        32.2914,
+        32.8852,
+        33.5949,
+        32.8618,
+        33.1191
+      ],
+      "minimum_temperature": 29.0455,
+      "maximum_temperature": 33.5949,
+      "mean_temperature": 31.7843,
+      "maximum_rise": 1.4328,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 100,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.5915,
+      "temperature_change": 4.0733,
+      "temperatures": [
+        29.0435,
+        29.6147,
+        30.8553,
+        32.2887,
+        32.8824,
+        33.5915,
+        32.8601,
+        33.1168
+      ],
+      "minimum_temperature": 29.0435,
+      "maximum_temperature": 33.5915,
+      "mean_temperature": 31.7816,
+      "maximum_rise": 1.4334,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 88,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.5881,
+      "temperature_change": 4.0729,
+      "temperatures": [
+        29.0416,
+        29.6118,
+        30.8519,
+        32.286,
+        32.8797,
+        33.5881,
+        32.8584,
+        33.1145
+      ],
+      "minimum_temperature": 29.0416,
+      "maximum_temperature": 33.5881,
+      "mean_temperature": 31.779,
+      "maximum_rise": 1.4341,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 76,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.5848,
+      "temperature_change": 4.0726,
+      "temperatures": [
+        29.0396,
+        29.6089,
+        30.8485,
+        32.2833,
+        32.877,
+        33.5848,
+        32.8566,
+        33.1122
+      ],
+      "minimum_temperature": 29.0396,
+      "maximum_temperature": 33.5848,
+      "mean_temperature": 31.7764,
+      "maximum_rise": 1.4348,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 64,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.5814,
+      "temperature_change": 4.0722,
+      "temperatures": [
+        29.0377,
+        29.606,
+        30.8451,
+        32.2806,
+        32.8743,
+        33.5814,
+        32.8549,
+        33.1099
+      ],
+      "minimum_temperature": 29.0377,
+      "maximum_temperature": 33.5814,
+      "mean_temperature": 31.7737,
+      "maximum_rise": 1.4355,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 53,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.578,
+      "temperature_change": 4.0719,
+      "temperatures": [
+        29.0357,
+        29.603,
+        30.8417,
+        32.2779,
+        32.8716,
+        33.578,
+        32.8532,
+        33.1076
+      ],
+      "minimum_temperature": 29.0357,
+      "maximum_temperature": 33.578,
+      "mean_temperature": 31.7711,
+      "maximum_rise": 1.4362,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 42,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.5747,
+      "temperature_change": 4.0715,
+      "temperatures": [
+        29.0338,
+        29.6001,
+        30.8383,
+        32.2752,
+        32.8689,
+        33.5747,
+        32.8515,
+        33.1053
+      ],
+      "minimum_temperature": 29.0338,
+      "maximum_temperature": 33.5747,
+      "mean_temperature": 31.7685,
+      "maximum_rise": 1.4369,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 31,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.5713,
+      "temperature_change": 4.0712,
+      "temperatures": [
+        29.0318,
+        29.5972,
+        30.835,
+        32.2725,
+        32.8662,
+        33.5713,
+        32.8498,
+        33.103
+      ],
+      "minimum_temperature": 29.0318,
+      "maximum_temperature": 33.5713,
+      "mean_temperature": 31.7659,
+      "maximum_rise": 1.4375,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 20,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.5679,
+      "temperature_change": 4.0708,
+      "temperatures": [
+        29.0299,
+        29.5943,
+        30.8316,
+        32.2698,
+        32.8634,
+        33.5679,
+        32.8481,
+        33.1007
+      ],
+      "minimum_temperature": 29.0299,
+      "maximum_temperature": 33.5679,
+      "mean_temperature": 31.7632,
+      "maximum_rise": 1.4382,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 9,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.5646,
+      "temperature_change": 4.0706,
+      "temperatures": [
+        29.0279,
+        29.5914,
+        30.8282,
+        32.2671,
+        32.8607,
+        33.5646,
+        32.8463,
+        33.0985
+      ],
+      "minimum_temperature": 29.0279,
+      "maximum_temperature": 33.5646,
+      "mean_temperature": 31.7606,
+      "maximum_rise": 1.4389,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 147,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.308,
+      "temperature_change": 4.0446,
+      "temperatures": [
+        28.8793,
+        29.3701,
+        30.5705,
+        32.0614,
+        32.654,
+        33.308,
+        32.7154,
+        32.9239
+      ],
+      "minimum_temperature": 28.8793,
+      "maximum_temperature": 33.308,
+      "mean_temperature": 31.5603,
+      "maximum_rise": 1.4909,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 135,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.3048,
+      "temperature_change": 4.0443,
+      "temperatures": [
+        28.8775,
+        29.3674,
+        30.5674,
+        32.0589,
+        32.6514,
+        33.3048,
+        32.7138,
+        32.9218
+      ],
+      "minimum_temperature": 28.8775,
+      "maximum_temperature": 33.3048,
+      "mean_temperature": 31.5579,
+      "maximum_rise": 1.4915,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 123,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.3016,
+      "temperature_change": 4.0439,
+      "temperatures": [
+        28.8757,
+        29.3647,
+        30.5642,
+        32.0563,
+        32.6489,
+        33.3016,
+        32.7122,
+        32.9196
+      ],
+      "minimum_temperature": 28.8757,
+      "maximum_temperature": 33.3016,
+      "mean_temperature": 31.5554,
+      "maximum_rise": 1.4921,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 111,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.2984,
+      "temperature_change": 4.0436,
+      "temperatures": [
+        28.8738,
+        29.3619,
+        30.561,
+        32.0538,
+        32.6463,
+        33.2984,
+        32.7106,
+        32.9174
+      ],
+      "minimum_temperature": 28.8738,
+      "maximum_temperature": 33.2984,
+      "mean_temperature": 31.5529,
+      "maximum_rise": 1.4928,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 99,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.2953,
+      "temperature_change": 4.0433,
+      "temperatures": [
+        28.872,
+        29.3592,
+        30.5578,
+        32.0512,
+        32.6438,
+        33.2953,
+        32.709,
+        32.9153
+      ],
+      "minimum_temperature": 28.872,
+      "maximum_temperature": 33.2953,
+      "mean_temperature": 31.5505,
+      "maximum_rise": 1.4934,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 87,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.2921,
+      "temperature_change": 4.0429,
+      "temperatures": [
+        28.8702,
+        29.3565,
+        30.5546,
+        32.0487,
+        32.6412,
+        33.2921,
+        32.7074,
+        32.9131
+      ],
+      "minimum_temperature": 28.8702,
+      "maximum_temperature": 33.2921,
+      "mean_temperature": 31.548,
+      "maximum_rise": 1.4941,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 75,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.289,
+      "temperature_change": 4.0426,
+      "temperatures": [
+        28.8684,
+        29.3538,
+        30.5515,
+        32.0462,
+        32.6387,
+        33.289,
+        32.7057,
+        32.911
+      ],
+      "minimum_temperature": 28.8684,
+      "maximum_temperature": 33.289,
+      "mean_temperature": 31.5455,
+      "maximum_rise": 1.4947,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 63,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.2858,
+      "temperature_change": 4.0424,
+      "temperatures": [
+        28.8665,
+        29.351,
+        30.5483,
+        32.0436,
+        32.6361,
+        33.2858,
+        32.7041,
+        32.9089
+      ],
+      "minimum_temperature": 28.8665,
+      "maximum_temperature": 33.2858,
+      "mean_temperature": 31.543,
+      "maximum_rise": 1.4953,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 52,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.2827,
+      "temperature_change": 4.042,
+      "temperatures": [
+        28.8647,
+        29.3483,
+        30.5451,
+        32.0411,
+        32.6336,
+        33.2827,
+        32.7025,
+        32.9067
+      ],
+      "minimum_temperature": 28.8647,
+      "maximum_temperature": 33.2827,
+      "mean_temperature": 31.5406,
+      "maximum_rise": 1.496,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 41,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.2795,
+      "temperature_change": 4.0417,
+      "temperatures": [
+        28.8629,
+        29.3456,
+        30.542,
+        32.0386,
+        32.6311,
+        33.2795,
+        32.7009,
+        32.9046
+      ],
+      "minimum_temperature": 28.8629,
+      "maximum_temperature": 33.2795,
+      "mean_temperature": 31.5382,
+      "maximum_rise": 1.4966,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 30,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.2764,
+      "temperature_change": 4.0413,
+      "temperatures": [
+        28.8611,
+        29.3429,
+        30.5388,
+        32.0361,
+        32.6285,
+        33.2764,
+        32.6993,
+        32.9024
+      ],
+      "minimum_temperature": 28.8611,
+      "maximum_temperature": 33.2764,
+      "mean_temperature": 31.5357,
+      "maximum_rise": 1.4973,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 19,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.2732,
+      "temperature_change": 4.0411,
+      "temperatures": [
+        28.8592,
+        29.3402,
+        30.5357,
+        32.0336,
+        32.626,
+        33.2732,
+        32.6977,
+        32.9003
+      ],
+      "minimum_temperature": 28.8592,
+      "maximum_temperature": 33.2732,
+      "mean_temperature": 31.5332,
+      "maximum_rise": 1.4979,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 8,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.2701,
+      "temperature_change": 4.0408,
+      "temperatures": [
+        28.8574,
+        29.3375,
+        30.5325,
+        32.031,
+        32.6235,
+        33.2701,
+        32.6961,
+        32.8982
+      ],
+      "minimum_temperature": 28.8574,
+      "maximum_temperature": 33.2701,
+      "mean_temperature": 31.5308,
+      "maximum_rise": 1.4985,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 146,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.0354,
+      "temperature_change": 4.017,
+      "temperatures": [
+        28.7215,
+        29.1351,
+        30.2968,
+        31.8429,
+        32.4344,
+        33.0354,
+        32.5764,
+        32.7385
+      ],
+      "minimum_temperature": 28.7215,
+      "maximum_temperature": 33.0354,
+      "mean_temperature": 31.3476,
+      "maximum_rise": 1.5461,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 134,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.0325,
+      "temperature_change": 4.0167,
+      "temperatures": [
+        28.7199,
+        29.1326,
+        30.294,
+        31.8406,
+        32.4321,
+        33.0325,
+        32.5749,
+        32.7366
+      ],
+      "minimum_temperature": 28.7199,
+      "maximum_temperature": 33.0325,
+      "mean_temperature": 31.3454,
+      "maximum_rise": 1.5466,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 122,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.0297,
+      "temperature_change": 4.0164,
+      "temperatures": [
+        28.7183,
+        29.1302,
+        30.2912,
+        31.8384,
+        32.4298,
+        33.0297,
+        32.5735,
+        32.7347
+      ],
+      "minimum_temperature": 28.7183,
+      "maximum_temperature": 33.0297,
+      "mean_temperature": 31.3432,
+      "maximum_rise": 1.5472,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 110,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.0269,
+      "temperature_change": 4.0161,
+      "temperatures": [
+        28.7166,
+        29.1278,
+        30.2883,
+        31.8361,
+        32.4275,
+        33.0269,
+        32.5721,
+        32.7327
+      ],
+      "minimum_temperature": 28.7166,
+      "maximum_temperature": 33.0269,
+      "mean_temperature": 31.341,
+      "maximum_rise": 1.5478,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 98,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.0241,
+      "temperature_change": 4.0158,
+      "temperatures": [
+        28.715,
+        29.1253,
+        30.2855,
+        31.8338,
+        32.4253,
+        33.0241,
+        32.5706,
+        32.7308
+      ],
+      "minimum_temperature": 28.715,
+      "maximum_temperature": 33.0241,
+      "mean_temperature": 31.3388,
+      "maximum_rise": 1.5483,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 86,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.0213,
+      "temperature_change": 4.0155,
+      "temperatures": [
+        28.7134,
+        29.1229,
+        30.2827,
+        31.8316,
+        32.423,
+        33.0213,
+        32.5692,
+        32.7289
+      ],
+      "minimum_temperature": 28.7134,
+      "maximum_temperature": 33.0213,
+      "mean_temperature": 31.3366,
+      "maximum_rise": 1.5489,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 74,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.0185,
+      "temperature_change": 4.0153,
+      "temperatures": [
+        28.7117,
+        29.1205,
+        30.2799,
+        31.8293,
+        32.4207,
+        33.0185,
+        32.5678,
+        32.727
+      ],
+      "minimum_temperature": 28.7117,
+      "maximum_temperature": 33.0185,
+      "mean_temperature": 31.3344,
+      "maximum_rise": 1.5494,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 62,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.0157,
+      "temperature_change": 4.015,
+      "temperatures": [
+        28.7101,
+        29.1181,
+        30.2771,
+        31.8271,
+        32.4185,
+        33.0157,
+        32.5663,
+        32.7251
+      ],
+      "minimum_temperature": 28.7101,
+      "maximum_temperature": 33.0157,
+      "mean_temperature": 31.3323,
+      "maximum_rise": 1.55,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 51,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.0129,
+      "temperature_change": 4.0147,
+      "temperatures": [
+        28.7085,
+        29.1157,
+        30.2743,
+        31.8248,
+        32.4162,
+        33.0129,
+        32.5649,
+        32.7232
+      ],
+      "minimum_temperature": 28.7085,
+      "maximum_temperature": 33.0129,
+      "mean_temperature": 31.3301,
+      "maximum_rise": 1.5505,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 40,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.0101,
+      "temperature_change": 4.0144,
+      "temperatures": [
+        28.7069,
+        29.1133,
+        30.2714,
+        31.8226,
+        32.414,
+        33.0101,
+        32.5635,
+        32.7213
+      ],
+      "minimum_temperature": 28.7069,
+      "maximum_temperature": 33.0101,
+      "mean_temperature": 31.3279,
+      "maximum_rise": 1.5512,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 29,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.0073,
+      "temperature_change": 4.0141,
+      "temperatures": [
+        28.7053,
+        29.1109,
+        30.2687,
+        31.8204,
+        32.4117,
+        33.0073,
+        32.5621,
+        32.7194
+      ],
+      "minimum_temperature": 28.7053,
+      "maximum_temperature": 33.0073,
+      "mean_temperature": 31.3257,
+      "maximum_rise": 1.5517,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 18,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.0045,
+      "temperature_change": 4.0138,
+      "temperatures": [
+        28.7037,
+        29.1085,
+        30.2659,
+        31.8181,
+        32.4095,
+        33.0045,
+        32.5606,
+        32.7175
+      ],
+      "minimum_temperature": 28.7037,
+      "maximum_temperature": 33.0045,
+      "mean_temperature": 31.3235,
+      "maximum_rise": 1.5522,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 7,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 33.0017,
+      "temperature_change": 4.0135,
+      "temperatures": [
+        28.7021,
+        29.1061,
+        30.2631,
+        31.8159,
+        32.4073,
+        33.0017,
+        32.5592,
+        32.7156
+      ],
+      "minimum_temperature": 28.7021,
+      "maximum_temperature": 33.0017,
+      "mean_temperature": 31.3214,
+      "maximum_rise": 1.5528,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 145,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.7997,
+      "temperature_change": 3.9931,
+      "temperatures": [
+        28.5851,
+        28.9318,
+        30.0602,
+        31.6539,
+        32.2445,
+        32.7997,
+        32.4561,
+        32.5782
+      ],
+      "minimum_temperature": 28.5851,
+      "maximum_temperature": 32.7997,
+      "mean_temperature": 31.1637,
+      "maximum_rise": 1.5937,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 133,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.7973,
+      "temperature_change": 3.9929,
+      "temperatures": [
+        28.5837,
+        28.9298,
+        30.0578,
+        31.6521,
+        32.2426,
+        32.7973,
+        32.4549,
+        32.5766
+      ],
+      "minimum_temperature": 28.5837,
+      "maximum_temperature": 32.7973,
+      "mean_temperature": 31.1619,
+      "maximum_rise": 1.5943,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 121,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.795,
+      "temperature_change": 3.9926,
+      "temperatures": [
+        28.5824,
+        28.9278,
+        30.0555,
+        31.6502,
+        32.2407,
+        32.795,
+        32.4538,
+        32.575
+      ],
+      "minimum_temperature": 28.5824,
+      "maximum_temperature": 32.795,
+      "mean_temperature": 31.1601,
+      "maximum_rise": 1.5947,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 109,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.7926,
+      "temperature_change": 3.9924,
+      "temperatures": [
+        28.581,
+        28.9258,
+        30.0531,
+        31.6483,
+        32.2388,
+        32.7926,
+        32.4526,
+        32.5734
+      ],
+      "minimum_temperature": 28.581,
+      "maximum_temperature": 32.7926,
+      "mean_temperature": 31.1582,
+      "maximum_rise": 1.5952,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 97,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.7903,
+      "temperature_change": 3.9921,
+      "temperatures": [
+        28.5797,
+        28.9237,
+        30.0508,
+        31.6464,
+        32.2369,
+        32.7903,
+        32.4514,
+        32.5718
+      ],
+      "minimum_temperature": 28.5797,
+      "maximum_temperature": 32.7903,
+      "mean_temperature": 31.1564,
+      "maximum_rise": 1.5956,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 85,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.788,
+      "temperature_change": 3.992,
+      "temperatures": [
+        28.5783,
+        28.9217,
+        30.0485,
+        31.6446,
+        32.2351,
+        32.788,
+        32.4502,
+        32.5703
+      ],
+      "minimum_temperature": 28.5783,
+      "maximum_temperature": 32.788,
+      "mean_temperature": 31.1546,
+      "maximum_rise": 1.5961,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 73,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.7857,
+      "temperature_change": 3.9917,
+      "temperatures": [
+        28.577,
+        28.9197,
+        30.0461,
+        31.6427,
+        32.2332,
+        32.7857,
+        32.449,
+        32.5687
+      ],
+      "minimum_temperature": 28.577,
+      "maximum_temperature": 32.7857,
+      "mean_temperature": 31.1528,
+      "maximum_rise": 1.5966,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 61,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.7834,
+      "temperature_change": 3.9915,
+      "temperatures": [
+        28.5756,
+        28.9178,
+        30.0438,
+        31.6409,
+        32.2313,
+        32.7834,
+        32.4478,
+        32.5671
+      ],
+      "minimum_temperature": 28.5756,
+      "maximum_temperature": 32.7834,
+      "mean_temperature": 31.151,
+      "maximum_rise": 1.5971,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 50,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.781,
+      "temperature_change": 3.9912,
+      "temperatures": [
+        28.5743,
+        28.9158,
+        30.0415,
+        31.639,
+        32.2295,
+        32.781,
+        32.4466,
+        32.5655
+      ],
+      "minimum_temperature": 28.5743,
+      "maximum_temperature": 32.781,
+      "mean_temperature": 31.1491,
+      "maximum_rise": 1.5975,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 39,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.7787,
+      "temperature_change": 3.991,
+      "temperatures": [
+        28.573,
+        28.9138,
+        30.0392,
+        31.6372,
+        32.2276,
+        32.7787,
+        32.4455,
+        32.564
+      ],
+      "minimum_temperature": 28.573,
+      "maximum_temperature": 32.7787,
+      "mean_temperature": 31.1474,
+      "maximum_rise": 1.598,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 28,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.7765,
+      "temperature_change": 3.9908,
+      "temperatures": [
+        28.5716,
+        28.9118,
+        30.0369,
+        31.6353,
+        32.2258,
+        32.7765,
+        32.4443,
+        32.5624
+      ],
+      "minimum_temperature": 28.5716,
+      "maximum_temperature": 32.7765,
+      "mean_temperature": 31.1456,
+      "maximum_rise": 1.5984,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 17,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.7742,
+      "temperature_change": 3.9906,
+      "temperatures": [
+        28.5703,
+        28.9098,
+        30.0346,
+        31.6335,
+        32.2239,
+        32.7742,
+        32.4431,
+        32.5609
+      ],
+      "minimum_temperature": 28.5703,
+      "maximum_temperature": 32.7742,
+      "mean_temperature": 31.1438,
+      "maximum_rise": 1.5989,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 6,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.7719,
+      "temperature_change": 3.9903,
+      "temperatures": [
+        28.569,
+        28.9079,
+        30.0323,
+        31.6317,
+        32.2221,
+        32.7719,
+        32.442,
+        32.5593
+      ],
+      "minimum_temperature": 28.569,
+      "maximum_temperature": 32.7719,
+      "mean_temperature": 31.142,
+      "maximum_rise": 1.5994,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 144,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.6132,
+      "temperature_change": 3.9743,
+      "temperatures": [
+        28.4771,
+        28.771,
+        29.873,
+        31.5045,
+        32.0942,
+        32.6132,
+        32.361,
+        32.4514
+      ],
+      "minimum_temperature": 28.4771,
+      "maximum_temperature": 32.6132,
+      "mean_temperature": 31.0182,
+      "maximum_rise": 1.6315,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 132,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.6114,
+      "temperature_change": 3.9741,
+      "temperatures": [
+        28.4761,
+        28.7695,
+        29.8712,
+        31.5031,
+        32.0928,
+        32.6114,
+        32.3601,
+        32.4502
+      ],
+      "minimum_temperature": 28.4761,
+      "maximum_temperature": 32.6114,
+      "mean_temperature": 31.0168,
+      "maximum_rise": 1.6319,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 120,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.6097,
+      "temperature_change": 3.9739,
+      "temperatures": [
+        28.4751,
+        28.768,
+        29.8695,
+        31.5017,
+        32.0914,
+        32.6097,
+        32.3592,
+        32.449
+      ],
+      "minimum_temperature": 28.4751,
+      "maximum_temperature": 32.6097,
+      "mean_temperature": 31.0155,
+      "maximum_rise": 1.6322,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 108,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.608,
+      "temperature_change": 3.9737,
+      "temperatures": [
+        28.4741,
+        28.7665,
+        29.8677,
+        31.5003,
+        32.09,
+        32.608,
+        32.3584,
+        32.4478
+      ],
+      "minimum_temperature": 28.4741,
+      "maximum_temperature": 32.608,
+      "mean_temperature": 31.0141,
+      "maximum_rise": 1.6326,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 96,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.6062,
+      "temperature_change": 3.9735,
+      "temperatures": [
+        28.4731,
+        28.765,
+        29.866,
+        31.4989,
+        32.0886,
+        32.6062,
+        32.3575,
+        32.4466
+      ],
+      "minimum_temperature": 28.4731,
+      "maximum_temperature": 32.6062,
+      "mean_temperature": 31.0127,
+      "maximum_rise": 1.6329,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 84,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.6045,
+      "temperature_change": 3.9734,
+      "temperatures": [
+        28.4721,
+        28.7635,
+        29.8643,
+        31.4975,
+        32.0872,
+        32.6045,
+        32.3566,
+        32.4455
+      ],
+      "minimum_temperature": 28.4721,
+      "maximum_temperature": 32.6045,
+      "mean_temperature": 31.0114,
+      "maximum_rise": 1.6332,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 72,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.6028,
+      "temperature_change": 3.9732,
+      "temperatures": [
+        28.4711,
+        28.7621,
+        29.8625,
+        31.4961,
+        32.0859,
+        32.6028,
+        32.3557,
+        32.4443
+      ],
+      "minimum_temperature": 28.4711,
+      "maximum_temperature": 32.6028,
+      "mean_temperature": 31.0101,
+      "maximum_rise": 1.6336,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 60,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.6011,
+      "temperature_change": 3.973,
+      "temperatures": [
+        28.4701,
+        28.7606,
+        29.8608,
+        31.4948,
+        32.0845,
+        32.6011,
+        32.3549,
+        32.4431
+      ],
+      "minimum_temperature": 28.4701,
+      "maximum_temperature": 32.6011,
+      "mean_temperature": 31.0087,
+      "maximum_rise": 1.634,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 49,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.5994,
+      "temperature_change": 3.9729,
+      "temperatures": [
+        28.4691,
+        28.7591,
+        29.8591,
+        31.4934,
+        32.0831,
+        32.5994,
+        32.354,
+        32.442
+      ],
+      "minimum_temperature": 28.4691,
+      "maximum_temperature": 32.5994,
+      "mean_temperature": 31.0074,
+      "maximum_rise": 1.6343,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 38,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.5977,
+      "temperature_change": 3.9726,
+      "temperatures": [
+        28.4682,
+        28.7577,
+        29.8574,
+        31.4921,
+        32.0818,
+        32.5977,
+        32.3531,
+        32.4408
+      ],
+      "minimum_temperature": 28.4682,
+      "maximum_temperature": 32.5977,
+      "mean_temperature": 31.0061,
+      "maximum_rise": 1.6347,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 27,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.596,
+      "temperature_change": 3.9725,
+      "temperatures": [
+        28.4672,
+        28.7562,
+        29.8557,
+        31.4907,
+        32.0804,
+        32.596,
+        32.3523,
+        32.4397
+      ],
+      "minimum_temperature": 28.4672,
+      "maximum_temperature": 32.596,
+      "mean_temperature": 31.0048,
+      "maximum_rise": 1.635,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 16,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.5944,
+      "temperature_change": 3.9723,
+      "temperatures": [
+        28.4662,
+        28.7548,
+        29.854,
+        31.4894,
+        32.0791,
+        32.5944,
+        32.3514,
+        32.4385
+      ],
+      "minimum_temperature": 28.4662,
+      "maximum_temperature": 32.5944,
+      "mean_temperature": 31.0035,
+      "maximum_rise": 1.6354,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 5,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.5927,
+      "temperature_change": 3.9722,
+      "temperatures": [
+        28.4652,
+        28.7533,
+        29.8524,
+        31.488,
+        32.0777,
+        32.5927,
+        32.3506,
+        32.4374
+      ],
+      "minimum_temperature": 28.4652,
+      "maximum_temperature": 32.5927,
+      "mean_temperature": 31.0022,
+      "maximum_rise": 1.6356,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 143,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4812,
+      "temperature_change": 3.9609,
+      "temperatures": [
+        28.4007,
+        28.6572,
+        29.7405,
+        31.3987,
+        31.9879,
+        32.4812,
+        32.2937,
+        32.3616
+      ],
+      "minimum_temperature": 28.4007,
+      "maximum_temperature": 32.4812,
+      "mean_temperature": 30.9152,
+      "maximum_rise": 1.6582,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 131,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4801,
+      "temperature_change": 3.9608,
+      "temperatures": [
+        28.4,
+        28.6562,
+        29.7393,
+        31.3977,
+        31.987,
+        32.4801,
+        32.2931,
+        32.3608
+      ],
+      "minimum_temperature": 28.4,
+      "maximum_temperature": 32.4801,
+      "mean_temperature": 30.9143,
+      "maximum_rise": 1.6584,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 119,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4789,
+      "temperature_change": 3.9606,
+      "temperatures": [
+        28.3994,
+        28.6552,
+        29.7381,
+        31.3968,
+        31.986,
+        32.4789,
+        32.2925,
+        32.36
+      ],
+      "minimum_temperature": 28.3994,
+      "maximum_temperature": 32.4789,
+      "mean_temperature": 30.9134,
+      "maximum_rise": 1.6587,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 107,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4777,
+      "temperature_change": 3.9605,
+      "temperatures": [
+        28.3987,
+        28.6542,
+        29.737,
+        31.3959,
+        31.9851,
+        32.4777,
+        32.2919,
+        32.3592
+      ],
+      "minimum_temperature": 28.3987,
+      "maximum_temperature": 32.4777,
+      "mean_temperature": 30.9125,
+      "maximum_rise": 1.6589,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 95,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4766,
+      "temperature_change": 3.9605,
+      "temperatures": [
+        28.398,
+        28.6532,
+        29.7358,
+        31.395,
+        31.9842,
+        32.4766,
+        32.2913,
+        32.3585
+      ],
+      "minimum_temperature": 28.398,
+      "maximum_temperature": 32.4766,
+      "mean_temperature": 30.9116,
+      "maximum_rise": 1.6592,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 83,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4755,
+      "temperature_change": 3.9603,
+      "temperatures": [
+        28.3974,
+        28.6522,
+        29.7347,
+        31.3941,
+        31.9833,
+        32.4755,
+        32.2908,
+        32.3577
+      ],
+      "minimum_temperature": 28.3974,
+      "maximum_temperature": 32.4755,
+      "mean_temperature": 30.9107,
+      "maximum_rise": 1.6594,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 71,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4743,
+      "temperature_change": 3.9602,
+      "temperatures": [
+        28.3967,
+        28.6513,
+        29.7335,
+        31.3931,
+        31.9823,
+        32.4743,
+        32.2902,
+        32.3569
+      ],
+      "minimum_temperature": 28.3967,
+      "maximum_temperature": 32.4743,
+      "mean_temperature": 30.9098,
+      "maximum_rise": 1.6596,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 59,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4732,
+      "temperature_change": 3.96,
+      "temperatures": [
+        28.3961,
+        28.6503,
+        29.7324,
+        31.3922,
+        31.9814,
+        32.4732,
+        32.2896,
+        32.3561
+      ],
+      "minimum_temperature": 28.3961,
+      "maximum_temperature": 32.4732,
+      "mean_temperature": 30.9089,
+      "maximum_rise": 1.6598,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 48,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4721,
+      "temperature_change": 3.96,
+      "temperatures": [
+        28.3954,
+        28.6493,
+        29.7313,
+        31.3913,
+        31.9805,
+        32.4721,
+        32.289,
+        32.3554
+      ],
+      "minimum_temperature": 28.3954,
+      "maximum_temperature": 32.4721,
+      "mean_temperature": 30.908,
+      "maximum_rise": 1.66,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 37,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4709,
+      "temperature_change": 3.9598,
+      "temperatures": [
+        28.3948,
+        28.6483,
+        29.7301,
+        31.3904,
+        31.9796,
+        32.4709,
+        32.2885,
+        32.3546
+      ],
+      "minimum_temperature": 28.3948,
+      "maximum_temperature": 32.4709,
+      "mean_temperature": 30.9072,
+      "maximum_rise": 1.6603,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 26,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4698,
+      "temperature_change": 3.9598,
+      "temperatures": [
+        28.3941,
+        28.6474,
+        29.729,
+        31.3895,
+        31.9787,
+        32.4698,
+        32.2879,
+        32.3539
+      ],
+      "minimum_temperature": 28.3941,
+      "maximum_temperature": 32.4698,
+      "mean_temperature": 30.9063,
+      "maximum_rise": 1.6605,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 15,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4687,
+      "temperature_change": 3.9596,
+      "temperatures": [
+        28.3935,
+        28.6464,
+        29.7279,
+        31.3887,
+        31.9778,
+        32.4687,
+        32.2873,
+        32.3531
+      ],
+      "minimum_temperature": 28.3935,
+      "maximum_temperature": 32.4687,
+      "mean_temperature": 30.9054,
+      "maximum_rise": 1.6608,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 4,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4676,
+      "temperature_change": 3.9596,
+      "temperatures": [
+        28.3928,
+        28.6455,
+        29.7268,
+        31.3878,
+        31.9769,
+        32.4676,
+        32.2868,
+        32.3524
+      ],
+      "minimum_temperature": 28.3928,
+      "maximum_temperature": 32.4676,
+      "mean_temperature": 30.9046,
+      "maximum_rise": 1.661,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 66,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.44,
+      "temperature_change": 3.9567,
+      "temperatures": [
+        28.3768,
+        28.6216,
+        29.699,
+        31.3656,
+        31.9547,
+        32.44,
+        32.2727,
+        32.3335
+      ],
+      "minimum_temperature": 28.3768,
+      "maximum_temperature": 32.44,
+      "mean_temperature": 30.883,
+      "maximum_rise": 1.6666,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 78,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4393,
+      "temperature_change": 3.9567,
+      "temperatures": [
+        28.3764,
+        28.621,
+        29.6983,
+        31.365,
+        31.9541,
+        32.4393,
+        32.2723,
+        32.3331
+      ],
+      "minimum_temperature": 28.3764,
+      "maximum_temperature": 32.4393,
+      "mean_temperature": 30.8824,
+      "maximum_rise": 1.6667,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 90,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4386,
+      "temperature_change": 3.9566,
+      "temperatures": [
+        28.376,
+        28.6204,
+        29.6977,
+        31.3645,
+        31.9536,
+        32.4386,
+        32.2719,
+        32.3326
+      ],
+      "minimum_temperature": 28.376,
+      "maximum_temperature": 32.4386,
+      "mean_temperature": 30.8819,
+      "maximum_rise": 1.6668,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 102,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4379,
+      "temperature_change": 3.9565,
+      "temperatures": [
+        28.3756,
+        28.6198,
+        29.697,
+        31.3639,
+        31.953,
+        32.4379,
+        32.2716,
+        32.3321
+      ],
+      "minimum_temperature": 28.3756,
+      "maximum_temperature": 32.4379,
+      "mean_temperature": 30.8814,
+      "maximum_rise": 1.6669,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 114,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4372,
+      "temperature_change": 3.9565,
+      "temperatures": [
+        28.3752,
+        28.6193,
+        29.6963,
+        31.3634,
+        31.9524,
+        32.4372,
+        32.2712,
+        32.3317
+      ],
+      "minimum_temperature": 28.3752,
+      "maximum_temperature": 32.4372,
+      "mean_temperature": 30.8808,
+      "maximum_rise": 1.6671,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 126,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4365,
+      "temperature_change": 3.9564,
+      "temperatures": [
+        28.3748,
+        28.6187,
+        29.6956,
+        31.3628,
+        31.9519,
+        32.4365,
+        32.2709,
+        32.3312
+      ],
+      "minimum_temperature": 28.3748,
+      "maximum_temperature": 32.4365,
+      "mean_temperature": 30.8803,
+      "maximum_rise": 1.6672,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 138,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.4358,
+      "temperature_change": 3.9563,
+      "temperatures": [
+        28.3744,
+        28.6181,
+        29.6949,
+        31.3623,
+        31.9513,
+        32.4358,
+        32.2705,
+        32.3307
+      ],
+      "minimum_temperature": 28.3744,
+      "maximum_temperature": 32.4358,
+      "mean_temperature": 30.8798,
+      "maximum_rise": 1.6674,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 142,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3985,
+      "temperature_change": 3.9526,
+      "temperatures": [
+        28.3528,
+        28.5859,
+        29.6574,
+        31.3324,
+        31.9213,
+        32.3985,
+        32.2515,
+        32.3054
+      ],
+      "minimum_temperature": 28.3528,
+      "maximum_temperature": 32.3985,
+      "mean_temperature": 30.8506,
+      "maximum_rise": 1.675,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 130,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3979,
+      "temperature_change": 3.9524,
+      "temperatures": [
+        28.3525,
+        28.5853,
+        29.6568,
+        31.3319,
+        31.9208,
+        32.3979,
+        32.2512,
+        32.3049
+      ],
+      "minimum_temperature": 28.3525,
+      "maximum_temperature": 32.3979,
+      "mean_temperature": 30.8502,
+      "maximum_rise": 1.6751,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 118,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3972,
+      "temperature_change": 3.9524,
+      "temperatures": [
+        28.3521,
+        28.5848,
+        29.6561,
+        31.3313,
+        31.9202,
+        32.3972,
+        32.2508,
+        32.3045
+      ],
+      "minimum_temperature": 28.3521,
+      "maximum_temperature": 32.3972,
+      "mean_temperature": 30.8496,
+      "maximum_rise": 1.6752,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 106,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3966,
+      "temperature_change": 3.9523,
+      "temperatures": [
+        28.3517,
+        28.5842,
+        29.6555,
+        31.3308,
+        31.9197,
+        32.3966,
+        32.2505,
+        32.304
+      ],
+      "minimum_temperature": 28.3517,
+      "maximum_temperature": 32.3966,
+      "mean_temperature": 30.8491,
+      "maximum_rise": 1.6753,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 94,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3959,
+      "temperature_change": 3.9523,
+      "temperatures": [
+        28.3513,
+        28.5837,
+        29.6548,
+        31.3303,
+        31.9192,
+        32.3959,
+        32.2502,
+        32.3036
+      ],
+      "minimum_temperature": 28.3513,
+      "maximum_temperature": 32.3959,
+      "mean_temperature": 30.8486,
+      "maximum_rise": 1.6755,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 82,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3953,
+      "temperature_change": 3.9522,
+      "temperatures": [
+        28.351,
+        28.5831,
+        29.6542,
+        31.3298,
+        31.9187,
+        32.3953,
+        32.2499,
+        32.3032
+      ],
+      "minimum_temperature": 28.351,
+      "maximum_temperature": 32.3953,
+      "mean_temperature": 30.8482,
+      "maximum_rise": 1.6756,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 70,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3946,
+      "temperature_change": 3.9521,
+      "temperatures": [
+        28.3506,
+        28.5826,
+        29.6535,
+        31.3293,
+        31.9182,
+        32.3946,
+        32.2495,
+        32.3027
+      ],
+      "minimum_temperature": 28.3506,
+      "maximum_temperature": 32.3946,
+      "mean_temperature": 30.8476,
+      "maximum_rise": 1.6758,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 58,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.394,
+      "temperature_change": 3.9521,
+      "temperatures": [
+        28.3502,
+        28.582,
+        29.6529,
+        31.3288,
+        31.9177,
+        32.394,
+        32.2492,
+        32.3023
+      ],
+      "minimum_temperature": 28.3502,
+      "maximum_temperature": 32.394,
+      "mean_temperature": 30.8471,
+      "maximum_rise": 1.6759,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 47,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3934,
+      "temperature_change": 3.952,
+      "temperatures": [
+        28.3499,
+        28.5815,
+        29.6523,
+        31.3283,
+        31.9172,
+        32.3934,
+        32.2489,
+        32.3019
+      ],
+      "minimum_temperature": 28.3499,
+      "maximum_temperature": 32.3934,
+      "mean_temperature": 30.8467,
+      "maximum_rise": 1.676,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 36,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3928,
+      "temperature_change": 3.952,
+      "temperatures": [
+        28.3495,
+        28.5809,
+        29.6517,
+        31.3278,
+        31.9167,
+        32.3928,
+        32.2486,
+        32.3015
+      ],
+      "minimum_temperature": 28.3495,
+      "maximum_temperature": 32.3928,
+      "mean_temperature": 30.8462,
+      "maximum_rise": 1.6761,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 25,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3922,
+      "temperature_change": 3.9518,
+      "temperatures": [
+        28.3492,
+        28.5804,
+        29.651,
+        31.3273,
+        31.9162,
+        32.3922,
+        32.2483,
+        32.301
+      ],
+      "minimum_temperature": 28.3492,
+      "maximum_temperature": 32.3922,
+      "mean_temperature": 30.8457,
+      "maximum_rise": 1.6763,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 14,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3916,
+      "temperature_change": 3.9518,
+      "temperatures": [
+        28.3488,
+        28.5799,
+        29.6504,
+        31.3268,
+        31.9157,
+        32.3916,
+        32.248,
+        32.3006
+      ],
+      "minimum_temperature": 28.3488,
+      "maximum_temperature": 32.3916,
+      "mean_temperature": 30.8452,
+      "maximum_rise": 1.6764,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 3,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.391,
+      "temperature_change": 3.9517,
+      "temperatures": [
+        28.3485,
+        28.5794,
+        29.6498,
+        31.3263,
+        31.9152,
+        32.391,
+        32.2477,
+        32.3002
+      ],
+      "minimum_temperature": 28.3485,
+      "maximum_temperature": 32.391,
+      "mean_temperature": 30.8448,
+      "maximum_rise": 1.6765,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 0,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3893,
+      "temperature_change": 3.9516,
+      "temperatures": [
+        28.3475,
+        28.5779,
+        29.6482,
+        31.325,
+        31.9139,
+        32.3893,
+        32.2468,
+        32.2991
+      ],
+      "minimum_temperature": 28.3475,
+      "maximum_temperature": 32.3893,
+      "mean_temperature": 30.8435,
+      "maximum_rise": 1.6768,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 11,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3888,
+      "temperature_change": 3.9516,
+      "temperatures": [
+        28.3472,
+        28.5775,
+        29.6477,
+        31.3246,
+        31.9135,
+        32.3888,
+        32.2466,
+        32.2988
+      ],
+      "minimum_temperature": 28.3472,
+      "maximum_temperature": 32.3888,
+      "mean_temperature": 30.8431,
+      "maximum_rise": 1.6769,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 22,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3883,
+      "temperature_change": 3.9515,
+      "temperatures": [
+        28.3469,
+        28.5771,
+        29.6472,
+        31.3242,
+        31.9131,
+        32.3883,
+        32.2463,
+        32.2984
+      ],
+      "minimum_temperature": 28.3469,
+      "maximum_temperature": 32.3883,
+      "mean_temperature": 30.8427,
+      "maximum_rise": 1.677,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 33,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3879,
+      "temperature_change": 3.9514,
+      "temperatures": [
+        28.3467,
+        28.5767,
+        29.6467,
+        31.3238,
+        31.9127,
+        32.3879,
+        32.2461,
+        32.2981
+      ],
+      "minimum_temperature": 28.3467,
+      "maximum_temperature": 32.3879,
+      "mean_temperature": 30.8423,
+      "maximum_rise": 1.6771,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 44,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3874,
+      "temperature_change": 3.9514,
+      "temperatures": [
+        28.3464,
+        28.5763,
+        29.6463,
+        31.3235,
+        31.9123,
+        32.3874,
+        32.2458,
+        32.2978
+      ],
+      "minimum_temperature": 28.3464,
+      "maximum_temperature": 32.3874,
+      "mean_temperature": 30.842,
+      "maximum_rise": 1.6772,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 55,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3869,
+      "temperature_change": 3.9514,
+      "temperatures": [
+        28.3461,
+        28.5759,
+        29.6458,
+        31.3231,
+        31.9119,
+        32.3869,
+        32.2456,
+        32.2975
+      ],
+      "minimum_temperature": 28.3461,
+      "maximum_temperature": 32.3869,
+      "mean_temperature": 30.8416,
+      "maximum_rise": 1.6773,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 67,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3865,
+      "temperature_change": 3.9513,
+      "temperatures": [
+        28.3458,
+        28.5755,
+        29.6453,
+        31.3227,
+        31.9116,
+        32.3865,
+        32.2454,
+        32.2971
+      ],
+      "minimum_temperature": 28.3458,
+      "maximum_temperature": 32.3865,
+      "mean_temperature": 30.8412,
+      "maximum_rise": 1.6774,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 79,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.386,
+      "temperature_change": 3.9512,
+      "temperatures": [
+        28.3456,
+        28.5751,
+        29.6448,
+        31.3223,
+        31.9112,
+        32.386,
+        32.2451,
+        32.2968
+      ],
+      "minimum_temperature": 28.3456,
+      "maximum_temperature": 32.386,
+      "mean_temperature": 30.8409,
+      "maximum_rise": 1.6775,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 91,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3855,
+      "temperature_change": 3.9512,
+      "temperatures": [
+        28.3453,
+        28.5747,
+        29.6444,
+        31.322,
+        31.9108,
+        32.3855,
+        32.2449,
+        32.2965
+      ],
+      "minimum_temperature": 28.3453,
+      "maximum_temperature": 32.3855,
+      "mean_temperature": 30.8405,
+      "maximum_rise": 1.6776,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 103,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3851,
+      "temperature_change": 3.9512,
+      "temperatures": [
+        28.345,
+        28.5743,
+        29.6439,
+        31.3216,
+        31.9104,
+        32.3851,
+        32.2447,
+        32.2962
+      ],
+      "minimum_temperature": 28.345,
+      "maximum_temperature": 32.3851,
+      "mean_temperature": 30.8402,
+      "maximum_rise": 1.6777,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 115,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3846,
+      "temperature_change": 3.9511,
+      "temperatures": [
+        28.3448,
+        28.5739,
+        29.6435,
+        31.3212,
+        31.9101,
+        32.3846,
+        32.2444,
+        32.2959
+      ],
+      "minimum_temperature": 28.3448,
+      "maximum_temperature": 32.3846,
+      "mean_temperature": 30.8398,
+      "maximum_rise": 1.6777,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 127,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3842,
+      "temperature_change": 3.9511,
+      "temperatures": [
+        28.3445,
+        28.5735,
+        29.643,
+        31.3209,
+        31.9097,
+        32.3842,
+        32.2442,
+        32.2956
+      ],
+      "minimum_temperature": 28.3445,
+      "maximum_temperature": 32.3842,
+      "mean_temperature": 30.8394,
+      "maximum_rise": 1.6779,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 139,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3837,
+      "temperature_change": 3.951,
+      "temperatures": [
+        28.3443,
+        28.5731,
+        29.6426,
+        31.3205,
+        31.9093,
+        32.3837,
+        32.244,
+        32.2953
+      ],
+      "minimum_temperature": 28.3443,
+      "maximum_temperature": 32.3837,
+      "mean_temperature": 30.8391,
+      "maximum_rise": 1.6779,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 141,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3588,
+      "temperature_change": 3.9485,
+      "temperatures": [
+        28.3299,
+        28.5517,
+        29.6176,
+        31.3006,
+        31.8893,
+        32.3588,
+        32.2313,
+        32.2784
+      ],
+      "minimum_temperature": 28.3299,
+      "maximum_temperature": 32.3588,
+      "mean_temperature": 30.8197,
+      "maximum_rise": 1.683,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 129,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3586,
+      "temperature_change": 3.9485,
+      "temperatures": [
+        28.3297,
+        28.5515,
+        29.6174,
+        31.3004,
+        31.8891,
+        32.3586,
+        32.2312,
+        32.2782
+      ],
+      "minimum_temperature": 28.3297,
+      "maximum_temperature": 32.3586,
+      "mean_temperature": 30.8195,
+      "maximum_rise": 1.683,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 117,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3584,
+      "temperature_change": 3.9485,
+      "temperatures": [
+        28.3296,
+        28.5513,
+        29.6172,
+        31.3002,
+        31.889,
+        32.3584,
+        32.2311,
+        32.2781
+      ],
+      "minimum_temperature": 28.3296,
+      "maximum_temperature": 32.3584,
+      "mean_temperature": 30.8194,
+      "maximum_rise": 1.683,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 105,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3582,
+      "temperature_change": 3.9484,
+      "temperatures": [
+        28.3295,
+        28.5511,
+        29.6169,
+        31.3001,
+        31.8888,
+        32.3582,
+        32.2309,
+        32.2779
+      ],
+      "minimum_temperature": 28.3295,
+      "maximum_temperature": 32.3582,
+      "mean_temperature": 30.8192,
+      "maximum_rise": 1.6832,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 93,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.358,
+      "temperature_change": 3.9484,
+      "temperatures": [
+        28.3294,
+        28.5509,
+        29.6167,
+        31.2999,
+        31.8886,
+        32.358,
+        32.2308,
+        32.2778
+      ],
+      "minimum_temperature": 28.3294,
+      "maximum_temperature": 32.358,
+      "mean_temperature": 30.819,
+      "maximum_rise": 1.6832,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 1,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.358,
+      "temperature_change": 3.9484,
+      "temperatures": [
+        28.3294,
+        28.551,
+        29.6168,
+        31.2999,
+        31.8886,
+        32.358,
+        32.2309,
+        32.2778
+      ],
+      "minimum_temperature": 28.3294,
+      "maximum_temperature": 32.358,
+      "mean_temperature": 30.8191,
+      "maximum_rise": 1.6831,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 12,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3578,
+      "temperature_change": 3.9484,
+      "temperatures": [
+        28.3293,
+        28.5508,
+        29.6166,
+        31.2998,
+        31.8885,
+        32.3578,
+        32.2308,
+        32.2777
+      ],
+      "minimum_temperature": 28.3293,
+      "maximum_temperature": 32.3578,
+      "mean_temperature": 30.8189,
+      "maximum_rise": 1.6832,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 81,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3578,
+      "temperature_change": 3.9484,
+      "temperatures": [
+        28.3292,
+        28.5508,
+        29.6165,
+        31.2997,
+        31.8885,
+        32.3578,
+        32.2307,
+        32.2776
+      ],
+      "minimum_temperature": 28.3292,
+      "maximum_temperature": 32.3578,
+      "mean_temperature": 30.8188,
+      "maximum_rise": 1.6832,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 69,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3576,
+      "temperature_change": 3.9484,
+      "temperatures": [
+        28.3291,
+        28.5506,
+        29.6163,
+        31.2996,
+        31.8883,
+        32.3576,
+        32.2306,
+        32.2775
+      ],
+      "minimum_temperature": 28.3291,
+      "maximum_temperature": 32.3576,
+      "mean_temperature": 30.8187,
+      "maximum_rise": 1.6833,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 23,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3576,
+      "temperature_change": 3.9483,
+      "temperatures": [
+        28.3292,
+        28.5506,
+        29.6164,
+        31.2996,
+        31.8883,
+        32.3576,
+        32.2307,
+        32.2775
+      ],
+      "minimum_temperature": 28.3292,
+      "maximum_temperature": 32.3576,
+      "mean_temperature": 30.8187,
+      "maximum_rise": 1.6832,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 34,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3575,
+      "temperature_change": 3.9483,
+      "temperatures": [
+        28.3291,
+        28.5505,
+        29.6162,
+        31.2995,
+        31.8882,
+        32.3575,
+        32.2306,
+        32.2774
+      ],
+      "minimum_temperature": 28.3291,
+      "maximum_temperature": 32.3575,
+      "mean_temperature": 30.8186,
+      "maximum_rise": 1.6833,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 57,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3574,
+      "temperature_change": 3.9484,
+      "temperatures": [
+        28.329,
+        28.5504,
+        29.6161,
+        31.2994,
+        31.8881,
+        32.3574,
+        32.2305,
+        32.2774
+      ],
+      "minimum_temperature": 28.329,
+      "maximum_temperature": 32.3574,
+      "mean_temperature": 30.8185,
+      "maximum_rise": 1.6833,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 45,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3573,
+      "temperature_change": 3.9483,
+      "temperatures": [
+        28.329,
+        28.5503,
+        29.616,
+        31.2993,
+        31.8881,
+        32.3573,
+        32.2305,
+        32.2773
+      ],
+      "minimum_temperature": 28.329,
+      "maximum_temperature": 32.3573,
+      "mean_temperature": 30.8185,
+      "maximum_rise": 1.6833,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 35,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.357,
+      "temperature_change": 3.9483,
+      "temperatures": [
+        28.3288,
+        28.5501,
+        29.6158,
+        31.2991,
+        31.8878,
+        32.357,
+        32.2303,
+        32.2771
+      ],
+      "minimum_temperature": 28.3288,
+      "maximum_temperature": 32.357,
+      "mean_temperature": 30.8182,
+      "maximum_rise": 1.6833,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    },
+    {
+      "tile_id": 68,
+      "risk_level": "LOW",
+      "risk_score": 1,
+      "peak_temperature": 32.3569,
+      "temperature_change": 3.9483,
+      "temperatures": [
+        28.3288,
+        28.55,
+        29.6157,
+        31.299,
+        31.8878,
+        32.3569,
+        32.2303,
+        32.2771
+      ],
+      "minimum_temperature": 28.3288,
+      "maximum_temperature": 32.3569,
+      "mean_temperature": 30.8182,
+      "maximum_rise": 1.6833,
+      "reasons": [
+        "High temperature variability"
+      ],
+      "decision": "NORMAL_MONITORING",
+      "priority": "LOW",
+      "recommended_action": "Continue normal monitoring."
+    }
+  ]
+}
