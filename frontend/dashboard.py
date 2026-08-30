@@ -1,7 +1,10 @@
 import html
+import json
 import time
+from datetime import date, datetime
 from textwrap import dedent
 
+import pydeck as pdk
 import requests
 import streamlit as st
 
@@ -57,12 +60,235 @@ def api_get(endpoint, timeout=10, retries=1):
     raise last_error
 
 
+def api_post(endpoint, payload, timeout=370):
+    """Post a user-requested live analysis and preserve useful API errors."""
+    response = requests.post(
+        f"{API_BASE_URL}{endpoint}",
+        json=payload,
+        timeout=timeout,
+    )
+    if not response.ok:
+        try:
+            detail = response.json().get("detail", response.text)
+        except ValueError:
+            detail = response.text or f"HTTP {response.status_code}"
+        raise RuntimeError(f"HTTP {response.status_code}: {detail}")
+    try:
+        return response.json()
+    except ValueError as error:
+        raise RuntimeError("The FortyGuard API returned invalid JSON.") from error
+
+
+def parse_aoi(value):
+    """Validate the coordinate-ring form accepted by POST /analyze."""
+    try:
+        polygon = json.loads(value)
+    except json.JSONDecodeError as error:
+        raise ValueError("AOI must be valid JSON containing coordinate pairs.") from error
+    if not isinstance(polygon, list) or len(polygon) < 4:
+        raise ValueError("AOI must contain at least four coordinate pairs.")
+    if any(not isinstance(point, list) or len(point) != 2 for point in polygon):
+        raise ValueError("Each AOI point must be [longitude, latitude].")
+    if polygon[0] != polygon[-1]:
+        raise ValueError("The AOI polygon must be closed (first and last points match).")
+    return polygon
+
+
+def live_dashboard_data(live_result):
+    """Adapt a completed reusable-pipeline result to the existing dashboard data."""
+    analysis = live_result.get("analysis", {})
+    if not isinstance(analysis, dict) or not analysis.get("available"):
+        return None
+    decisions = analysis.get("decision_analysis", {})
+    decision_list = decisions.get("all_decisions", [])
+    distribution = decisions.get("decision_distribution", {})
+    if not isinstance(decision_list, list) or not isinstance(distribution, dict):
+        return None
+    return {
+        "summary": {
+            "tiles_processed": len(decision_list),
+            "immediate_alerts": distribution.get("IMMEDIATE_ALERT", 0),
+            "high_priority": distribution.get("HIGH_PRIORITY_MONITORING", 0),
+            "enhanced_monitoring": distribution.get("ENHANCED_MONITORING", 0),
+            "normal_monitoring": distribution.get("NORMAL_MONITORING", 0),
+        },
+        "tiles": decision_list,
+        "top_tiles": decisions.get("top_risk_tiles", []),
+        "alerts": [tile for tile in decision_list if tile.get("priority") == "CRITICAL"],
+        "risk_map_data": analysis.get("enriched_geojson", {"type": "FeatureCollection", "features": []}),
+        "system_info": {
+            "data_source": "Live FortyGuard analysis",
+            "activity_id": live_result.get("activity_id"),
+        },
+    }
+
+
 def number(value, default=0.0):
     try:
         return float(value)
     except (TypeError, ValueError):
         return default
 
+
+# ============================================================
+# MAP HELPERS
+# ============================================================
+
+def collect_coordinates(coordinates):
+    """
+    Recursively collect [longitude, latitude] pairs
+    from GeoJSON coordinates.
+    """
+
+    points = []
+
+    if not isinstance(coordinates, list):
+        return points
+
+    # A single [longitude, latitude] coordinate
+    if (
+        len(coordinates) >= 2
+        and isinstance(coordinates[0], (int, float))
+        and isinstance(coordinates[1], (int, float))
+    ):
+        points.append(
+            (
+                float(coordinates[0]),
+                float(coordinates[1])
+            )
+        )
+
+        return points
+
+    # Nested Polygon / MultiPolygon coordinates
+    for item in coordinates:
+
+        points.extend(
+            collect_coordinates(item)
+        )
+
+    return points
+
+
+def get_map_bounds(features):
+    """
+    Calculate geographic bounds from all GeoJSON features.
+    """
+
+    points = []
+
+    for feature in features:
+
+        geometry = feature.get(
+            "geometry",
+            {}
+        )
+
+        coordinates = geometry.get(
+            "coordinates",
+            []
+        )
+
+        points.extend(
+            collect_coordinates(
+                coordinates
+            )
+        )
+
+    if not points:
+
+        return None
+
+    longitudes = [
+        point[0]
+        for point in points
+    ]
+
+    latitudes = [
+        point[1]
+        for point in points
+    ]
+
+    return {
+        "min_longitude": min(longitudes),
+        "max_longitude": max(longitudes),
+        "min_latitude": min(latitudes),
+        "max_latitude": max(latitudes),
+    }
+
+
+def get_map_view_state(features):
+    """
+    Calculate a map center and zoom level from
+    the actual FortyGuard GeoJSON bounds.
+    """
+
+    bounds = get_map_bounds(
+        features
+    )
+
+    # Safe fallback
+    if bounds is None:
+
+        return pdk.ViewState(
+            latitude=0,
+            longitude=0,
+            zoom=2
+        )
+
+    min_lon = bounds["min_longitude"]
+    max_lon = bounds["max_longitude"]
+
+    min_lat = bounds["min_latitude"]
+    max_lat = bounds["max_latitude"]
+
+    center_longitude = (
+        min_lon + max_lon
+    ) / 2
+
+    center_latitude = (
+        min_lat + max_lat
+    ) / 2
+
+    longitude_span = (
+        max_lon - min_lon
+    )
+
+    latitude_span = (
+        max_lat - min_lat
+    )
+
+    largest_span = max(
+        longitude_span,
+        latitude_span
+    )
+
+    # Choose zoom according to geographic extent.
+    if largest_span < 0.01:
+        zoom = 13
+
+    elif largest_span < 0.03:
+        zoom = 12
+
+    elif largest_span < 0.08:
+        zoom = 11
+
+    elif largest_span < 0.2:
+        zoom = 10
+
+    elif largest_span < 1:
+        zoom = 8
+
+    else:
+        zoom = 5
+
+    return pdk.ViewState(
+        latitude=center_latitude,
+        longitude=center_longitude,
+        zoom=zoom,
+        pitch=0,
+        bearing=0
+    )
 
 # ============================================================
 # CUSTOM CSS
@@ -209,6 +435,10 @@ try:
 
     system_info = api_get("/info")
 
+    risk_map_data = api_get(
+        "/risk-map"
+    )
+
     api_online = True
 
 except requests.RequestException as error:
@@ -265,6 +495,7 @@ with st.sidebar:
     render_html(
         """
         <a href="#system-overview">Overview</a><br>
+        <a href="#spatial-risk-map">Spatial Risk Map</a><br>
         <a href="#active-alerts">Active Alerts</a><br>
         <a href="#top-risk-areas">Top Risk Areas</a><br>
         <a href="#tile-investigation">Tile Investigation</a><br>
@@ -276,6 +507,15 @@ with st.sidebar:
     )
 
     st.divider()
+
+    st.markdown("### Data Mode")
+
+    data_mode = st.radio(
+        "Dashboard data source",
+        ("Demo / Validated 8-Hour Dataset", "Live FortyGuard Analysis"),
+        key="data_mode",
+        label_visibility="collapsed",
+    )
 
     if st.button(
         "🔄 Refresh Dashboard",
@@ -313,6 +553,90 @@ with status_column:
     render_html(
         '<div class="status-online">● SYSTEM ONLINE</div>'
     )
+
+
+# ============================================================
+# NEW LIVE ANALYSIS
+# ============================================================
+
+st.divider()
+
+render_html(
+    '<div class="section-title">New FortyGuard Analysis</div>'
+)
+
+st.caption(
+    "Submit only when you need a new live heatmap. The validated 8-hour dataset remains available as the demo mode."
+)
+
+with st.form("live_analysis_form", clear_on_submit=False):
+
+    default_aoi = json.dumps(
+        [
+            [-74.0158, 40.7057], [-74.0033, 40.7057],
+            [-74.0033, 40.7181], [-74.0158, 40.7181],
+            [-74.0158, 40.7057],
+        ],
+        indent=2,
+    )
+
+    aoi_text = st.text_area(
+        "Polygon / AOI (JSON coordinate ring)",
+        value=default_aoi,
+        height=160,
+        help="Use [longitude, latitude] pairs and repeat the first pair at the end.",
+    )
+    form_col1, form_col2, form_col3, form_col4 = st.columns(4)
+    with form_col1:
+        start_date = st.date_input("Start date", value=date(2024, 7, 15))
+    with form_col2:
+        start_time = st.time_input("Start time", value=datetime.strptime("17:00", "%H:%M").time())
+    with form_col3:
+        analytic_type = st.selectbox("Analytic type", ("tcm",))
+    with form_col4:
+        granularity = st.number_input("Granularity", min_value=1, value=100, step=1)
+    run_live_analysis = st.form_submit_button("RUN ANALYSIS", use_container_width=True)
+
+if run_live_analysis:
+    try:
+        payload = {
+            "polygon_aoi": parse_aoi(aoi_text),
+            "start_date": start_date.isoformat(),
+            "start_time": start_time.strftime("%H:%M"),
+            "analytic_type": analytic_type,
+            "granularity": int(granularity),
+        }
+        with st.spinner("Submitting to FortyGuard and waiting for processing…"):
+            result = api_post("/analyze", payload)
+        if not result.get("success"):
+            raise RuntimeError("The API did not confirm a successful analysis.")
+        st.session_state["live_analysis_result"] = result
+        st.session_state["data_mode"] = "Live FortyGuard Analysis"
+        st.success(f"Completed — activity ID: {result.get('activity_id', 'unknown')}")
+    except (ValueError, RuntimeError, requests.RequestException) as error:
+        st.error(f"Live analysis failed: {error}")
+
+live_result = st.session_state.get("live_analysis_result")
+if data_mode == "Live FortyGuard Analysis" and live_result:
+    adapted_live_data = live_dashboard_data(live_result)
+    if adapted_live_data:
+        summary = adapted_live_data["summary"]
+        tiles = adapted_live_data["tiles"]
+        top_tiles = adapted_live_data["top_tiles"]
+        alerts = adapted_live_data["alerts"]
+        risk_map_data = adapted_live_data["risk_map_data"]
+        system_info = adapted_live_data["system_info"]
+        st.info(f"Displaying live analysis {live_result.get('activity_id', '')}.")
+    else:
+        message = live_result.get("analysis", {}).get(
+            "reason",
+            "The live result could not be processed into risk data.",
+        )
+        st.warning(
+            f"Live heatmap completed, but the dashboard remains in validated demo mode: {message}"
+        )
+elif data_mode == "Live FortyGuard Analysis":
+    st.info("Run a new FortyGuard analysis to populate live dashboard data. The validated demo data remains displayed.")
 
 
 # ============================================================
@@ -500,6 +824,431 @@ with analytics_col2:
 
         </div>
         """
+    )
+
+
+# ============================================================
+# SPATIAL THERMAL RISK MAP
+# ============================================================
+
+st.divider()
+
+render_html(
+    '<div id="spatial-risk-map" '
+    'class="section-title">'
+    '🗺️ Spatial Thermal Risk Map'
+    '</div>'
+)
+
+st.caption(
+    "FortyGuard thermal risk classification across "
+    "the monitored geographic tiles."
+)
+
+
+# --------------------------------------------------------
+# Get GeoJSON features
+# --------------------------------------------------------
+
+map_features = risk_map_data.get(
+    "features",
+    []
+)
+
+
+if map_features:
+
+    # --------------------------------------------------------
+    # Add visualization color to each feature
+    # --------------------------------------------------------
+
+    visual_features = []
+
+    for feature in map_features:
+
+        properties = feature.get(
+            "properties",
+            {}
+        )
+
+        risk_level = str(
+            properties.get(
+                "risk_level",
+                "LOW"
+            )
+        ).upper()
+
+
+        # -----------------------------------------------
+        # Risk-based colors
+        # -----------------------------------------------
+
+        if risk_level == "CRITICAL":
+
+            fill_color = [
+                255,
+                60,
+                60,
+                190
+            ]
+
+            line_color = [
+                255,
+                40,
+                40,
+                230
+            ]
+
+        elif risk_level == "HIGH":
+
+            fill_color = [
+                255,
+                170,
+                50,
+                180
+            ]
+
+            line_color = [
+                255,
+                145,
+                30,
+                220
+            ]
+
+        elif risk_level == "MEDIUM":
+
+            fill_color = [
+                255,
+                220,
+                60,
+                170
+            ]
+
+            line_color = [
+                235,
+                190,
+                30,
+                210
+            ]
+
+        else:
+
+            fill_color = [
+                60,
+                200,
+                120,
+                140
+            ]
+
+            line_color = [
+                50,
+                160,
+                100,
+                190
+            ]
+
+
+        enriched_properties = {
+            **properties,
+
+            "fill_color": fill_color,
+
+            "line_color": line_color
+        }
+
+
+        visual_features.append(
+            {
+                "type": "Feature",
+
+                "geometry": feature.get(
+                    "geometry"
+                ),
+
+                "properties":
+                    enriched_properties
+            }
+        )
+
+
+    # --------------------------------------------------------
+    # Build GeoJSON
+    # --------------------------------------------------------
+
+    visual_geojson = {
+        "type": "FeatureCollection",
+
+        "features":
+            visual_features
+    }
+
+
+    # --------------------------------------------------------
+    # Create GeoJSON layer
+    # --------------------------------------------------------
+
+    risk_layer = pdk.Layer(
+        "GeoJsonLayer",
+
+        data=visual_geojson,
+
+        pickable=True,
+
+        stroked=True,
+
+        filled=True,
+
+        extruded=False,
+
+        wireframe=True,
+
+        get_fill_color=
+            "properties.fill_color",
+
+        get_line_color=
+            "properties.line_color",
+
+        get_line_width=2,
+
+        auto_highlight=True,
+
+        highlight_color=[
+            255,
+            255,
+            255,
+            220
+        ]
+    )
+
+
+    # --------------------------------------------------------
+    # Map view
+    # --------------------------------------------------------
+
+    view_state = get_map_view_state(
+        visual_features
+    )
+
+
+    # --------------------------------------------------------
+    # Tooltip
+    # --------------------------------------------------------
+
+    tooltip = {
+        "html": """
+        <div style="font-family: Arial;">
+
+            <div style="
+                font-size:16px;
+                font-weight:700;
+                margin-bottom:8px;
+            ">
+                🛡️ Tile {tile_id}
+            </div>
+
+            <b>Risk Level:</b>
+            {risk_level}
+            <br/>
+
+            <b>Risk Score:</b>
+            {risk_score}
+            <br/>
+
+            <b>Peak Temperature:</b>
+            {peak_temperature} °C
+            <br/>
+
+            <b>Temperature Change:</b>
+            {temperature_change} °C
+            <br/>
+
+            <b>Decision:</b>
+            {decision}
+            <br/>
+
+            <b>Priority:</b>
+            {priority}
+
+        </div>
+    """,
+
+        "style": {
+            "backgroundColor": "#11161d",
+            "color": "#ffffff",
+            "fontSize": "13px",
+            "padding": "10px"
+        }
+    }
+
+
+    # --------------------------------------------------------
+    # Display map
+    # --------------------------------------------------------
+
+    st.pydeck_chart(
+        pdk.Deck(
+            layers=[risk_layer],
+
+            initial_view_state=view_state,
+
+            tooltip=tooltip,
+
+            map_style=None
+        ),
+
+        use_container_width=True
+    )
+
+
+    # --------------------------------------------------------
+    # Map legend
+    # --------------------------------------------------------
+
+    st.markdown("### Risk Legend")
+
+    legend_columns = st.columns(4)
+
+
+    with legend_columns[0]:
+
+        st.markdown(
+            "🔴 **CRITICAL**"
+        )
+
+
+    with legend_columns[1]:
+
+        st.markdown(
+            "🟠 **HIGH**"
+        )
+
+
+    with legend_columns[2]:
+
+        st.markdown(
+            "🟡 **MEDIUM**"
+        )
+
+
+    with legend_columns[3]:
+
+        st.markdown(
+            "🟢 **LOW**"
+        )
+
+
+    # ============================================================
+    # MAP TILE SELECTION
+    # ============================================================
+
+    st.markdown("---")
+
+    st.markdown(
+        "### 🧭 Investigate a Map Tile"
+    )
+
+    map_tile_ids = sorted(
+        int(
+            feature.get(
+                "properties",
+                {}
+            ).get(
+                "tile_id"
+            )
+        )
+        for feature in map_features
+        if feature.get(
+            "properties",
+            {}
+        ).get(
+            "tile_id"
+        ) is not None
+    )
+
+    if map_tile_ids:
+
+        selected_map_tile = st.selectbox(
+            "Select a tile from the spatial map",
+            map_tile_ids,
+            key="map_tile_selector"
+        )
+
+        selected_map_feature = next(
+            (
+                feature
+                for feature in map_features
+                if feature.get(
+                    "properties",
+                    {}
+                ).get(
+                    "tile_id"
+                ) == selected_map_tile
+            ),
+            None
+        )
+
+        if selected_map_feature:
+
+            properties = selected_map_feature.get(
+                "properties",
+                {}
+            )
+
+            c1, c2, c3, c4 = st.columns(4)
+
+            with c1:
+
+                st.metric(
+                    "Tile",
+                    properties.get(
+                        "tile_id",
+                        "N/A"
+                    )
+                )
+
+            with c2:
+
+                st.metric(
+                    "Risk",
+                    properties.get(
+                        "risk_level",
+                        "UNKNOWN"
+                    )
+                )
+
+            with c3:
+
+                st.metric(
+                    "Risk Score",
+                    properties.get(
+                        "risk_score",
+                        0
+                    )
+                )
+
+            with c4:
+
+                st.metric(
+                    "Peak Temperature",
+                    f"{number(
+                        properties.get(
+                            "peak_temperature"
+                        )
+                    ):.2f} °C"
+                )
+
+    else:
+
+        st.info(
+            "No map tile IDs are available."
+        )
+
+
+else:
+
+    st.warning(
+        "No geographic tile data was returned "
+        "by the FortyGuard API."
     )
 
 
@@ -744,10 +1493,15 @@ if tile_ids:
 
 
     selected_tile_id = st.selectbox(
-        "Select a tile",
-        tile_ids,
-        index=default_index
+    "Select a tile",
+    tile_ids,
+    index=(
+        tile_ids.index(selected_map_tile)
+        if "selected_map_tile" in locals()
+        and selected_map_tile in tile_ids
+        else default_index
     )
+)
 
 
     # --------------------------------------------------------

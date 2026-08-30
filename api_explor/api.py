@@ -1,6 +1,23 @@
 import json
+import logging
 import os
+from datetime import date, time
+from typing import Literal
 
+from pydantic import BaseModel, ConfigDict, Field, field_validator
+from analysis.reusable_pipeline import (
+    InsufficientObservationsError,
+    process_live_history,
+)
+from services.fortyguard_client import (
+    FortyGuardClientError,
+    FortyGuardProcessingFailed,
+    FortyGuardProcessingTimeout,
+    FortyGuardResponseError,
+    FortyGuardUpstreamError,
+    submit_heatmap,
+    wait_for_result,
+)
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -14,6 +31,8 @@ app = FastAPI(
     description="Thermal Risk and Anomaly Detection API",
     version="1.0.0"
 )
+
+LOGGER = logging.getLogger(__name__)
 
 
 # ============================================================
@@ -127,6 +146,114 @@ def root():
     }
 
 
+# ============================================================
+# LIVE ANALYSIS REQUEST
+# ============================================================
+
+class AnalysisRequest(BaseModel):
+
+    model_config = ConfigDict(
+        json_schema_extra={
+            "examples": [{
+                "polygon_aoi": [
+                    [-74.0158, 40.7057],
+                    [-74.0033, 40.7057],
+                    [-74.0033, 40.7181],
+                    [-74.0158, 40.7181],
+                    [-74.0158, 40.7057],
+                ],
+                "start_date": "2024-07-15",
+                "start_time": "17:00:00",
+                "analytic_type": "tcm",
+                "granularity": 100,
+            }]
+        }
+    )
+
+    polygon_aoi: list[list[float]] = Field(min_length=4)
+
+    start_date: date
+
+    start_time: time
+
+    # This endpoint's request model contains the fields required for a TCM heatmap.
+    # Other FortyGuard analytics need additional, analytic-specific parameters.
+    analytic_type: Literal["tcm"] = "tcm"
+
+    granularity: int = Field(default=100, ge=1)
+
+    @field_validator("polygon_aoi")
+    @classmethod
+    def validate_polygon(cls, polygon: list[list[float]]) -> list[list[float]]:
+        if any(len(point) != 2 for point in polygon):
+            raise ValueError("polygon_aoi points must contain exactly longitude and latitude.")
+        if polygon[0] != polygon[-1]:
+            raise ValueError("polygon_aoi must be closed: its first and last points must match.")
+        for longitude, latitude in polygon:
+            if not -180 <= longitude <= 180 or not -90 <= latitude <= 90:
+                raise ValueError("polygon_aoi contains an out-of-range longitude or latitude.")
+        return polygon
+
+# ============================================================
+# LIVE FORTYGUARD ANALYSIS
+# ============================================================
+
+@app.post("/analyze")
+def analyze(request: AnalysisRequest):
+
+    try:
+
+        activity_id = submit_heatmap(
+            polygon_aoi=request.polygon_aoi,
+            start_date=request.start_date.isoformat(),
+            # Successful FortyGuard submissions in this project use HH:MM,
+            # not the seconds-bearing ISO form emitted by Pydantic.
+            start_time=request.start_time.strftime("%H:%M"),
+            analytic_type=request.analytic_type,
+            granularity=request.granularity,
+        )
+
+
+        status_response = wait_for_result(activity_id)
+        activity_data = status_response.get("data", {})
+        observation_label = request.start_time.strftime("%H:%M")
+        try:
+            live_analysis = process_live_history({observation_label: status_response})
+        except InsufficientObservationsError as error:
+            # A single heatmap has one temperature per tile.  Do not invent
+            # temporal change/risk values that the validated methodology needs.
+            live_analysis = {"available": False, "reason": str(error)}
+        return {
+            "success": True,
+            "activity_id": activity_id,
+            "status": activity_data.get("status"),
+            "result": activity_data.get("result"),
+            "analysis": live_analysis,
+        }
+
+    except FortyGuardProcessingTimeout as error:
+        raise HTTPException(
+            status_code=504,
+            detail=str(error)
+        ) from error
+    except FortyGuardProcessingFailed as error:
+        raise HTTPException(
+            status_code=502,
+            detail=str(error)
+        ) from error
+    except FortyGuardUpstreamError as error:
+        status_code = 400 if error.status_code and 400 <= error.status_code < 500 else 502
+        raise HTTPException(status_code=status_code, detail=str(error)) from error
+    except FortyGuardResponseError as error:
+        raise HTTPException(status_code=502, detail=str(error)) from error
+    except FortyGuardClientError as error:
+        raise HTTPException(status_code=500, detail=str(error)) from error
+    except Exception:
+        LOGGER.exception("Unexpected error while processing /analyze")
+        raise HTTPException(
+            status_code=500,
+            detail="Unexpected local error while processing the analysis request. Check server logs."
+        )
 # ============================================================
 # HEALTH CHECK
 # ============================================================
